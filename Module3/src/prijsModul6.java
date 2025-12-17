@@ -1,0 +1,6 @@
+public class prijsModul6 {
+
+
+
+
+}
